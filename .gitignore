@@ -1,0 +1,28 @@
+# Dossiers Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+env/
+.env
+myenv/
+
+# Fichiers de modèles entraînés
+models/
+*.model
+*.weights
+*.hdf5
+
+# Notebooks temporaires
+.ipynb_checkpoints/
+*.ipynb
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Fichiers de configuration locaux
+*.local
+*.log
+*.tmp
